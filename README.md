@@ -47,3 +47,7 @@ Press **B** on the title screen. Drag the road, houses, cars and garage around t
 ![The level editor](editor.jpg)
 
 Made with three.js, which Game Vibes provides. The whole game is one file, `index.html`.
+
+## License
+
+[MIT](LICENSE)
